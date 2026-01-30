@@ -1,0 +1,8 @@
+{
+  "name": "DZ-Artisan Landing Page",
+  "description": "A high-end, modern landing page for Algeria's premier artisan-client connection platform, featuring an AI-powered project assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
